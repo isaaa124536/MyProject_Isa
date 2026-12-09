@@ -1,3 +1,3 @@
 #MyProject
-Repository baru dari PC lokal
-Belajar Reset dan Revert
+Repository baru dari PC lokal.
+Belajar Reset dan Revert.
